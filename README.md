@@ -76,7 +76,7 @@ MathMaster/
 
 ## 👨‍💻 Created by
 
-Your Name - Personal Math Learning Project
+Minh Tuấn - Personal Math Learning Project
 
 ---
 
