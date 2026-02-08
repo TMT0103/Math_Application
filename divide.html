@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Divide</title>
+</head>
+<body>
+
+  <audio id="myAudio">
+    <source src="wrong.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="myAudio2">
+    <source src="correct.mp3" type="audio/mpeg">
+  </audio>
+
+  <header>
+    <div class="container">
+      <div class="nav">
+        <a class="home-btn-header" href="index.html" title="Home"><i class="fa fa-home" aria-hidden="true"></i></a>
+        <h2><span><i class="fa fa-trophy" aria-hidden="true"></i></span> MATH 4 KIDS</h2>
+        <nav>
+          <ul>
+            <li><a href="add.html">Add</a></li>
+            <li><a href="subtract.html">Subtract</a></li>
+            <li><a href="multiply.html">Multiply</a></li>
+            <li class="current"><a href="divide.html">Divide</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrapper">
+    <div class="main-content">
+      <div class="game-card">
+        <div class="equation">
+          <h1 id="num1" style="color:#FE4A49">1</h1>
+          <h1 style="color: #2AB7CA;">/</h1>
+          <h1 id="num2" style="color: #FED766">1</h1>
+          <h1 style="color: #F86624">=</h1>
+          <h1 style="color: gray">?</h1>
+        </div>
+        <div class="answer-options">
+          <div class="options option-1">
+            <h1 id="option1">1</h1>
+          </div>
+          <div class="options option-2">
+            <h1 id="option2">2</h1>
+          </div>
+          <div class="options option-3">
+            <h1 id="option3">3</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="stats-panel">
+      <div class="stats-box">
+        <div class="stat-item">
+          <i class="fa fa-fire"></i>
+          <div class="stat-content">
+            <p class="stat-label">Score</p>
+            <h3 id="score">0</h3>
+          </div>
+        </div>
+        <div class="stat-item">
+          <i class="fa fa-star"></i>
+          <div class="stat-content">
+            <p class="stat-label">High Score</p>
+            <h3 id="high-score">0</h3>
+          </div>
+        </div>
+      </div>
+      <a class="exit-btn" href="index.html"><i class="fa fa-sign-out"></i> Home</a>
+    </div>
+  </div>
+
+  <script src="divide.js"></script>
+</body>
+
+</html>
